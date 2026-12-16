@@ -4,8 +4,8 @@
   "requiresCompatibilities": ["FARGATE"],
   "cpu": "512",
   "memory": "1024",
-  "executionRoleArn": "arn:aws:iam::559050236729:role/ecsTaskExecutionRole",
-  "taskRoleArn": "arn:aws:iam::559050236729:role/ecsTaskRole",
+  "executionRoleArn": "arn:aws:iam::34534534534545:role/ecsTaskExecutionRole",
+  "taskRoleArn": "arn:aws:iam::345345345345:role/ecsTaskRole",
   "containerDefinitions": [
     {
       "name": "the-swagger-api",
