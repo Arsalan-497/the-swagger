@@ -3,6 +3,7 @@ import path from 'path';
 
 const nextConfig: NextConfig = {
   output: 'standalone',
+  allowedDevOrigins: ['13.55.109.226'],
   outputFileTracingRoot: path.join(__dirname, '../../'),
   reactStrictMode: true,
   async rewrites() {
